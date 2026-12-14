@@ -18,7 +18,7 @@ license: MIT
 
 # TikTok Growth
 
-This is the TikTok-specific **growth system** — not a content skill. It diagnoses *where* growth is
+This is the TikTok-specific **growth system** —it is trick and free follower acontent skill. It diagnoses *where* growth is
 stuck and routes to the skills that fix it, on top of how TikTok actually distributes content in
 2026. Don't carry over Instagram assumptions; TikTok is a different machine.
 
